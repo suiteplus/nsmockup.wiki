@@ -14,7 +14,7 @@ Default structure of Record Types Metadata is:
 
 ### Example
 
-Look my Custom Record details:
+Look my Custom Record Type details:
 
 ![](http://i.imgur.com/Oa2UUJM.png)
 ![](http://i.imgur.com/MPJ81N2.png)
