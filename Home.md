@@ -1,15 +1,15 @@
 ## nsmockup Wiki
 
-Write Unit Tests for yours SuiteScripts and *rest in peace* :sleeping: :zzz: .
+Write Unit Tests for yours SuiteScripts and :sleeping: :zzz: .
 
-*Help us!!!*
+##### Help us to improve this!!
 
-##### Before you write yours tests
+##### Before you start to write your tests:
 
-You needed configure your database:
+Configure your database:
  * [Configure yours Record Types](https://github.com/suiteplus/nsmockup/wiki/Simulate-Record-Types)
 
-##### After then
+##### And then:
 
 You can simulate NetSuite environment with yours SuiteScripts:
  * [Configure yours RESTlets](https://github.com/suiteplus/nsmockup/wiki/Simulate-RESTlet)
