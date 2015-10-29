@@ -1,6 +1,6 @@
 ## nsmockup Wiki
 
-Write Unit Tests for yours SuiteScripts and :sleeping: :zzz: .
+Write Unit Tests for yours SuiteScripts and *relax* :sleeping: :zzz: .
 
 ##### Help us to improve this!!
 
