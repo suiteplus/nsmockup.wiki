@@ -1,4 +1,5 @@
 Default structure of Record Types Metadata is:
+
 ```json
 {
   "code": "customrecord_code",
@@ -20,6 +21,7 @@ Look my Custom Record Type details:
 ![](http://i.imgur.com/MPJ81N2.png)
 
 The Metadata for this Record is:
+##### metadata-customrecord_sp_my_record.js
 ```json
 {
   "code": "customrecord_sp_my_record",
@@ -60,6 +62,7 @@ The Metadata for this Record is:
 
 Then you can populate your Record Type with any values that you need for Unit Tests.
 
+##### customrecord_sp_my_record.js
 ```json
 [
    {
@@ -73,3 +76,14 @@ Then you can populate your Record Type with any values that you need for Unit Te
 ```
 
 *If your test needed information about __location__, you will create other Data JSON.*
+
+##### location.js
+```json
+[
+   {
+      "internalid": 1,
+      "other-field1": "other-value1",
+      "other-field2": "other-value2"
+   }
+]
+```
