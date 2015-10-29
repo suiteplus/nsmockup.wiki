@@ -13,6 +13,12 @@ Default structure of Record Types Metadata is:
 }
 ```
 
+### nsmockup Metadata
+
+The list of nsmockup Metadata you can see here: [nsmockup Metadata](https://github.com/suiteplus/nsmockup/tree/master/src/defaults-records/metadata).
+
+*Help us, if you found any mistake, please submit your Pull Resquest with yours changes.*
+
 ### Create Metadata JSON
 
 Look my Custom Record Type details:
