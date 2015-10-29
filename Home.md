@@ -13,6 +13,6 @@ You needed configure your database:
 
 You can simulate NetSuite environment with yours SuiteScripts:
  * [Configure yours RESTlets](https://github.com/suiteplus/nsmockup/wiki/Simulate-RESTlet)
- * [Configure yours Suitelets](https://github.com/suiteplus/nsmockup/wiki/Simulate-Suitelets)
- * [Configure yours Schedules](https://github.com/suiteplus/nsmockup/wiki/Simulate-Schedules)
+ * [Configure yours Suitelets](https://github.com/suiteplus/nsmockup/wiki/Simulate-Suitelet)
+ * [Configure yours Schedules](https://github.com/suiteplus/nsmockup/wiki/Simulate-Schedule)
  * [Configure yours User Events](https://github.com/suiteplus/nsmockup/wiki/Simulate-User-Event)
