@@ -20,7 +20,6 @@ Look my Custom Record Type details:
 ![](http://i.imgur.com/Oa2UUJM.png)
 ![](http://i.imgur.com/MPJ81N2.png)
 
-The Metadata for this Record is:
 ##### metadata-customrecord_sp_my_record.js
 ```json
 {
@@ -62,6 +61,8 @@ The Metadata for this Record is:
 
 Then you can populate your Record Type with any values that you need for Unit Tests.
 
+![](http://i.imgur.com/g746YH3.png)
+
 ##### customrecord_sp_my_record.js
 ```json
 [
@@ -82,6 +83,7 @@ Then you can populate your Record Type with any values that you need for Unit Te
 [
    {
       "internalid": 1,
+      "name": "Florianopolis",
       "other-field1": "other-value1",
       "other-field2": "other-value2"
    }
