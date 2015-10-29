@@ -12,7 +12,7 @@ Default structure of Record Types Metadata is:
 }
 ```
 
-### Example
+### Create Metadata JSON
 
 Look my Custom Record Type details:
 
@@ -55,3 +55,21 @@ The Metadata for this Record is:
   ]
 }
 ```
+
+### Create Data JSON
+
+Then you can populate your Record Type with any values that you need for Unit Tests.
+
+```json
+[
+   {
+      "internalid": 12,
+      "name": "My Record",
+      "custrecord_sp_my_field_text": "My Record Field Text Value",
+      "custrecord_sp_my_field_ck": "T",
+      "custrecord_sp_my_field_select": 1
+   }
+]
+```
+
+*If your test needed information abou **location**, you will create other Data JSON.*
