@@ -72,4 +72,4 @@ Then you can populate your Record Type with any values that you need for Unit Te
 ]
 ```
 
-*If your test needed information abou **location**, you will create other Data JSON.*
+*If your test needed information about __location__, you will create other Data JSON.*
