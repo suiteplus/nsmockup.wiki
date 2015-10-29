@@ -1,6 +1,6 @@
 ## nsmockup Wiki
 
-Write Unit Tests for yours SuiteScripts and rest in peace.
+Write Unit Tests for yours SuiteScripts and *rest in peace* :sleeping: :zzz: .
 
 *Help us!!!*
 
